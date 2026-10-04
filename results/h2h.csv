@@ -1,0 +1,8 @@
+model_a,model_b,stores_a_better,stores,sign_test_p
+prophet_hol,snaive,59,60,1.0581813203458523e-16
+reg_hol,snaive,60,60,1.734723475976807e-18
+prophet,snaive,59,60,1.0581813203458523e-16
+prophet_hol,reg_hol,33,60,0.5189580031896518
+prophet_hol,prophet,8,60,5.205691473372798e-09
+reg_hol,reg_cal,11,60,7.561280982396751e-07
+prophet_hol,prophet_hol_nomask,37,60,0.09246098107292373

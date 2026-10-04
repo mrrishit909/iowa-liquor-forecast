@@ -1,0 +1,19 @@
+check,value
+"raw lines in the files, 2012-2025",36000732
+lines left after removing repeated whole rows,33257960
+distinct invoice ids (in 2025 an id covers several lines),32438046
+"lines with dollars <= 0 (returns and credits, kept in the sums)",15097
+lines dated outside their year's file,0
+lines with no store or item number,0
+"total dollars, 2012-2025",4937325243.65
+first order date,2012-01-03
+last order date,2025-12-31
+stores that ever bought,3370
+stores active every month 2014-2025 (eligible),477
+stores picked,60
+weeks used,730
+test origins,32
+test weeks per store,416
+"share of store-weeks with no purchase, test weeks, picked stores",0.077083
+"sales of the 60 stores as a share of all stores, 2018-2025",0.090262
+dollars in the dropped partial last week (29-31 Dec 2025),5667282.0
