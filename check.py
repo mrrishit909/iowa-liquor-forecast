@@ -8,7 +8,8 @@
    analyze.py), yearly.csv.
 3. The seasonal naive and both regressions, refitted for every store and origin by normal equations solved by Gauss-Jordan elimination (the three of
    them are the benchmarks, so they are hand-coded here), against the forecasts stored in results/forecasts.csv; the actuals against store_week.csv.
-   The three Prophet columns cannot be rebuilt without the library: they are taken as stored, and every score of them is recomputed.
+   The three Prophet columns cannot be rebuilt without the library: they are taken as stored, every score of them is recomputed, and for origins up to the end of the break
+   prophet_hol_nomask must equal prophet_hol (the same fit). verify_prophet.py refits 16 (store, origin) pairs with the library as a reproducibility check.
 4. Every row of accuracy.csv (error by model, size, year, holiday, period), h2h.csv (store-by-store wins and the sign test) and holiday_effects.csv
    (the regression fitted on all weeks, per store) from the stored forecasts and the weekly aggregates.
 Stored forecasts carry 6 decimals, so the regression forecasts are compared to within 2e-6 + 1e-6 relative; every other comparison is at 1e-8 relative.
@@ -305,6 +306,9 @@ def main():
     for r in fcs:
         stored[(int(r["store_no"]), date.fromisoformat(r["origin"]), date.fromisoformat(r["week"]))] = r
     exact("forecast rows", len(fcs), 60 * NORIG * H)
+    for r in fcs:  # structural identity of the design: before the break ends nothing is left out, so the two Prophet variants are the same fit
+        if date.fromisoformat(r["origin"]) <= B1:
+            exact("nomask identity", r["prophet_hol_nomask"], r["prophet_hol"])
     feat = [row_of(w) for w in weeks]
     for s in picked:
         acc_all, acc_nb = Acc(), Acc()
