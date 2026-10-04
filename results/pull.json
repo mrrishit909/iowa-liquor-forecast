@@ -1,0 +1,75 @@
+{
+ "pulled": "2026-10-04",
+ "files": {
+  "liquor_2012.zip": {
+   "url": "https://idh-be.iowa.gov/api/v1/datasets/1249/rows.csv",
+   "bytes": 431253959,
+   "sha256": "7a558cca5eecb6da75e25fdba79ab0e213769dcb07249b105195bbb3cb468a3c"
+  },
+  "liquor_2013.zip": {
+   "url": "https://idh-be.iowa.gov/api/v1/datasets/1250/rows.csv",
+   "bytes": 427521545,
+   "sha256": "21f791503cff7349ab699dccec15821cfb054cf2fb1d28335acf51543a3fb81e"
+  },
+  "liquor_2014.zip": {
+   "url": "https://idh-be.iowa.gov/api/v1/datasets/1251/rows.csv",
+   "bytes": 434564430,
+   "sha256": "8357af660e72c711d4b093c81ee506e21646185e2f579d20618b49d18fa1ea2f"
+  },
+  "liquor_2015.zip": {
+   "url": "https://idh-be.iowa.gov/api/v1/datasets/1252/rows.csv",
+   "bytes": 452752537,
+   "sha256": "725b55d7c8c5a3f4da98cd6f1deccd2fbc7da2c55092f8ba89cfcea103f8fadb"
+  },
+  "liquor_2016.zip": {
+   "url": "https://idh-be.iowa.gov/api/v1/datasets/1253/rows.csv",
+   "bytes": 469924295,
+   "sha256": "6523ca5ee95bcadd3eec36dbe2bf6240b6d70c9e72fb99b488e2b2f000a866cf"
+  },
+  "liquor_2017.zip": {
+   "url": "https://idh-be.iowa.gov/api/v1/datasets/1254/rows.csv",
+   "bytes": 472296619,
+   "sha256": "288aa06669b415c46087283dcdaad96c442da173baa2b184a4be5e2127c44433"
+  },
+  "liquor_2018.zip": {
+   "url": "https://idh-be.iowa.gov/api/v1/datasets/1255/rows.csv",
+   "bytes": 487757735,
+   "sha256": "0ef97e46284f8e2c1fe659c1382cbd37c3d07a7272d1074c8fc09c95b9dfbb08"
+  },
+  "liquor_2019.zip": {
+   "url": "https://idh-be.iowa.gov/api/v1/datasets/1256/rows.csv",
+   "bytes": 491437844,
+   "sha256": "d1d210337a468456f7083ef1c754c8e05c71ddb9e67a65dd3a57dd31ffeb27bb"
+  },
+  "liquor_2020.zip": {
+   "url": "https://idh-be.iowa.gov/api/v1/datasets/1257/rows.csv",
+   "bytes": 697030602,
+   "sha256": "36a1b86ab6f242259740bf0cbf8ecb015c91f85af1e41fac56c8dd3af04c7c93"
+  },
+  "liquor_2021.zip": {
+   "url": "https://idh-be.iowa.gov/api/v1/datasets/1258/rows.json",
+   "bytes": 1665446304,
+   "sha256": "51c4296a197c1fae535ca00ac26615ed41f1a6668075ed09516fe51aa8ce9ce4"
+  },
+  "liquor_2022.zip": {
+   "url": "https://idh-be.iowa.gov/api/v1/datasets/1259/rows.csv",
+   "bytes": 646255345,
+   "sha256": "8319e63475fe4e0442fbe0b8ea9a5029f1a6dfbdfab5e431280ed434393849f8"
+  },
+  "liquor_2023.zip": {
+   "url": "https://idh-be.iowa.gov/api/v1/datasets/1260/rows.csv",
+   "bytes": 666922635,
+   "sha256": "a626c86a90abf16f2afc5f35b54b20fa6f7db3d1ae7d0c383b57f3ca0e336e78"
+  },
+  "liquor_2024.zip": {
+   "url": "https://idh-be.iowa.gov/api/v1/datasets/1261/rows.json",
+   "bytes": 1419724039,
+   "sha256": "9fd8570fa40d72d5c8cf2bcd9b80efa2165a48217d072820675a61806e60ce12"
+  },
+  "liquor_2025.zip": {
+   "url": "https://idh-be.iowa.gov/api/v1/datasets/1262/rows.csv",
+   "bytes": 658589893,
+   "sha256": "d243efd72b7d0ca59867dcbdc21c7777ccf5c3aef6327783a840025f39c31eb0"
+  }
+ }
+}
